@@ -1,27 +1,25 @@
 # AhmedTrooper — Projects
 
-A central index of my flagship open-source projects. Each section below links to a repo, describes what it does, and lists the stack behind it.
+A central index of my flagship open-source and production projects. Each section below links to a repo or live deployment, describes what it does, and lists the stack behind it.
 
 ---
 
-## 🛡️ Shieldr
+## 📝 CollaTect
 
-**Defending your computer against the world's most chaotic penetration testers: toddlers and cats.**
+**A production-grade collaborative cloud LaTeX platform engineered as a fast, modern, and affordable alternative to legacy browser TeX suites.**
 
-A zero-compromise transparent screen lock and touch barrier for Linux, macOS & Windows. Built with **Tauri v2 + SolidJS + Rust**, Shieldr creates a fullscreen, always-on-top interactive barrier that intercepts mouse clicks, gestures, and OS shortcut keys while letting background videos and applications continue playing unobobstructed.
+CollaTect pairs a feature-modular Next.js 16 frontend with a strictly layered Rust (Edition 2024) Axum/Tokio backend, decoupling untrusted LaTeX compilation into isolated, offline, time-bounded execution workers. Engineered to run safely on a single 8 GB RAM node while scaling horizontally to multi-node production without single-node bottlenecks.
 
-- 🛡️ Transparent Click & Gesture Interceptor
-- 🔒 OS-Level Anti-Escape Guardrails (Alt+F4, Super, Ctrl+W, Alt+Tab)
-- 🔐 Zero-Knowledge Dual Vault — Quick Unlock PIN, Argon2id Master Password, BIP-39 Recovery Phrase, Tauri Stronghold + OS Keyring
-- ⏱️ Brute-Force Rate Limiting with exponential lockout
-- 🎨 Frosted Glass & Display Customization (transparent → blackout)
-- 📍 Discrete Floating Lock Badge with idle fade
-- 🔊 Procedural Web Audio FX (zero external assets)
-- 📜 Tamper-Resistant SQLite Audit Trail
+- ⚡ **Isolated Compile Workers** — Offline, time-bounded LaTeX execution decoupled from the HTTP tier with single-flight deduplication, crash-safe lease recovery, and up to 64 concurrent slots per worker node
+- 🤝 **High-Scale Real-Time Collaboration** — 300+ concurrent live peers per document room, unlimited read-only viewers, and up to 10,000 collaborators in self-hosted deployments with bounded presence fan-out
+- 🔐 **Hardened Cross-Domain Security** — Argon2id/JWT auth, first-party cookies, CSRF/CORS/CSP enforcement, coordinated multi-tab session refresh, and granular RBAC with transactional seat-limit guards
+- 🤖 **BYOK AI & Scoped MCP Server** — Bring-your-own-key AI assistance, scoped `/mcp` server integration, versioned project history, and transactional email invitations via Resend
+- 📐 **Stateless Horizontal Scaling** — Redis-backed cross-replica synchronization, distributed sliding-window rate limiting, and authenticated in-app PDF/log/asset streaming
+- 📱 **Adaptive Workspace** — Responsive narrow-viewport mobile editing alongside desktop split-pane workflows verified from 375px to 8K displays
 
-**Stack:** Tauri v2 · SolidJS · Rust · TypeScript
+**Stack:** Rust (Edition 2024) · Axum · Tokio · Next.js 16 · React 19 · TypeScript · Tailwind CSS v4 · shadcn/ui · TanStack Query · Zustand · Zod · PostgreSQL 17 · Redis 7 · S3 · Resend · MCP
 
-🔗 [GitHub](https://github.com/AhmedTrooper/Shieldr) · [Peerlist](https://peerlist.io/ahmedtrooper/project/shieldr)
+🔗 [Live](https://collatect.ahmedtrooper.me/)
 
 ---
 
@@ -42,6 +40,27 @@ RoleTect parses job descriptions into structured requirements and tailors profes
 **Stack:** Axum · Next.js · Tauri v2
 
 🔗 [GitHub](https://github.com/AhmedTrooper/RoleTect) · [Peerlist](https://peerlist.io/ahmedtrooper/project/roletect--your-ai-career-workspace)
+
+---
+
+## 🛡️ Shieldr
+
+**Defending your computer against the world's most chaotic penetration testers: toddlers and cats.**
+
+A zero-compromise transparent screen lock and touch barrier for Linux, macOS & Windows. Built with **Tauri v2 + SolidJS + Rust**, Shieldr creates a fullscreen, always-on-top interactive barrier that intercepts mouse clicks, gestures, and OS shortcut keys while letting background videos and applications continue playing unobstructed.
+
+- 🛡️ Transparent Click & Gesture Interceptor
+- 🔒 OS-Level Anti-Escape Guardrails (Alt+F4, Super, Ctrl+W, Alt+Tab)
+- 🔐 Zero-Knowledge Dual Vault — Quick Unlock PIN, Argon2id Master Password, BIP-39 Recovery Phrase, Tauri Stronghold + OS Keyring
+- ⏱️ Brute-Force Rate Limiting with exponential lockout
+- 🎨 Frosted Glass & Display Customization (transparent → blackout)
+- 📍 Discrete Floating Lock Badge with idle fade
+- 🔊 Procedural Web Audio FX (zero external assets)
+- 📜 Tamper-Resistant SQLite Audit Trail
+
+**Stack:** Tauri v2 · SolidJS · Rust · TypeScript
+
+🔗 [GitHub](https://github.com/AhmedTrooper/Shieldr) · [Peerlist](https://peerlist.io/ahmedtrooper/project/shieldr)
 
 ---
 
